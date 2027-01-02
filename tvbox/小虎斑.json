@@ -1,5 +1,5 @@
 {
-  "spider": "https://gitee.com/xhuban/getjar/raw/master/jar/custom_spider_cat.jar;md5;24849458549d50a6b58e5d7f28b20355",
+  "spider": "https://gitee.com/xhuban/getjar/raw/master/jar/custom_spider_cat.jar;md5;9713e3579d6b9f8aded12beda39649a8",
   "wallpaper": "https://xn--11x805d.xn--4kq62z5rby2qupq9ub.xyz/",
   "lives": [
     {
@@ -240,16 +240,6 @@
       }
     },
     {
-      "key": "bubu",
-      "name": "布布|软件",
-      "type": 3,
-      "api": "csp_HBYunDuoCAT",
-      "style": {
-        "type": "rect",
-        "ratio": 0.75
-      }
-    },
-    {
       "key": "tiantang",
       "name": "天堂|软件",
       "type": 3,
@@ -426,12 +416,6 @@
       "type": 3
     },
     {
-      "key": "HBYiQi",
-      "api": "csp_HBYiQiCAT",
-      "name": "一起|软件",
-      "type": 3
-    },
-    {
       "key": "独播",
       "name": "独播|软件",
       "type": 3,
@@ -578,37 +562,6 @@
       }
     },
     {
-      "key": "yunbo",
-      "name": "云播|软件",
-      "type": 3,
-      "api": "csp_HBAppYBCAT",
-      "style": {
-        "type": "rect",
-        "ratio": 0.75
-      }
-    },
-    {
-      "key": "appfox",
-      "name": "快映|软件",
-      "type": 3,
-      "api": "csp_HBAppFoxCAT",
-      "ext": "https://www.pjb777.top/ky4kbgq7b273.json"
-    },
-    {
-      "key": "appv7dsx",
-      "name": "大师|软件",
-      "type": 3,
-      "api": "csp_HBAppV7CAT",
-      "ext": "http://hb.小虎斑.site:25252/Pzo6HjcFDDABUgkM"
-    },
-    {
-      "key": "appv7fz",
-      "name": "粉猪|软件",
-      "type": 3,
-      "api": "csp_HBAppV7CAT",
-      "ext": "http://hb.小虎斑.site:25252/Pzo6HjcFDDIHBlMM"
-    },
-    {
       "key": "appv7zjdr",
       "name": "追剧|软件",
       "type": 3,
@@ -621,13 +574,6 @@
       "type": 3,
       "api": "csp_HBAppV7CAT",
       "ext": "http://hb.小虎斑.site:25252/Pzo6HjcFDCwHOQEM"
-    },
-    {
-      "key": "appv7mtq",
-      "name": "太奇|软件",
-      "type": 3,
-      "api": "csp_HBAppV7CAT",
-      "ext": "http://hb.小虎斑.site:25252/Pzo6HjcFDDsGKSsM"
     },
     {
       "key": "appv7llq",
@@ -707,28 +653,10 @@
       "api": "csp_HBYueYueCAT"
     },
     {
-      "key": "tiane",
-      "name": "天鹅|软件",
-      "type": 3,
-      "api": "csp_HBAppTeCAT"
-    },
-    {
-      "key": "xingmeng",
-      "name": "星梦|软件",
-      "type": 3,
-      "api": "csp_HBAppGetCAT"
-    },
-    {
       "key": "kanjume",
       "name": "看么|软件",
       "type": 3,
       "api": "csp_HBKanJuMeCAT"
-    },
-    {
-      "key": "muqi",
-      "name": "幕启|软件",
-      "type": 3,
-      "api": "csp_HBMuQiCAT"
     },
     {
       "key": "xiqudd",
@@ -749,12 +677,6 @@
       "type": 3,
       "api": "csp_HBHongGuoCAT",
       "ext": "http://hb.小虎斑.site:25252/DyVBHDtdDEQAUyRHDFALVA=="
-    },
-    {
-      "key": "yueting",
-      "name": "悦听|听书",
-      "type": 3,
-      "api": "csp_HBYouTingCAT"
     },
     {
       "key": "tingjinxia",
@@ -791,35 +713,9 @@
       }
     },
     {
-      "key": "seesee",
-      "name": "看客|网站",
-      "type": 3,
-      "api": "csp_HBseeSeeCAT",
-      "style": {
-        "type": "rect",
-        "ratio": 0.75
-      }
-    },
-    {
-      "key": "changzhang",
-      "name": "厂长|网站",
-      "type": 3,
-      "api": "csp_ChangZhangCAT",
-      "style": {
-        "type": "rect",
-        "ratio": 0.75
-      }
-    },
-    {
       "key": "HBMaiTian",
       "api": "csp_HBMaiTianCAT",
       "name": "美美|网站",
-      "type": 3
-    },
-    {
-      "key": "HBDYYZ",
-      "api": "csp_HBDYYZCAT",
-      "name": "驿站|网站",
       "type": 3
     },
     {
@@ -856,13 +752,6 @@
       "api": "csp_HBwwggCAT"
     },
     {
-      "key": "4Kav",
-      "name": "4Kav|网站",
-      "type": 3,
-      "api": "csp_HB4kavCAT",
-      "playerType": 2
-    },
-    {
       "key": "jarcai",
       "name": "文才|网站",
       "type": 3,
@@ -875,27 +764,6 @@
       "type": 3,
       "api": "csp_WcaiCAT",
       "ext": "https://zjuys.com/"
-    },
-    {
-      "key": "360",
-      "name": "360|网站",
-      "type": 3,
-      "api": "csp_HBcms10CAT",
-      "ext": "https://360zy.com/api.php/provide/vod/"
-    },
-    {
-      "key": "暴风",
-      "name": "暴风|网站",
-      "type": 3,
-      "api": "csp_HBcms10CAT",
-      "ext": "http://43.138.242.105:8686/api.php?key=104847348&id=id1"
-    },
-    {
-      "key": "maoyan",
-      "name": "摩崖|网站",
-      "type": 3,
-      "api": "csp_HBcms10CAT",
-      "ext": "https://api.maoyanapi.top/api.php/provide/vod/"
     },
     {
       "key": "天堂采集",
@@ -962,13 +830,6 @@
       }
     },
     {
-      "key": "小猫",
-      "name": "小猫|网站",
-      "type": 3,
-      "api": "csp_HBcms10CAT",
-      "ext": "https://vs.okcdn100.top/api.php/provide/vod/"
-    },
-    {
       "key": "tenteng",
       "name": "落日|网站",
       "type": 3,
@@ -1001,12 +862,6 @@
       "name": "馆源|网站",
       "type": 3,
       "api": "csp_HB360CAT"
-    },
-    {
-      "key": "kaixin",
-      "name": "开心|网站",
-      "type": 3,
-      "api": "csp_HBZhenLangCAT"
     },
     {
       "key": "体育",
@@ -1052,29 +907,10 @@
       "ext": "https://www.mdzyapi.com/api.php/provide/vod/"
     },
     {
-      "key": "zhinan",
-      "name": "指南|网站",
-      "type": 3,
-      "api": "csp_HBZhiNanCAT",
-      "ext": "https://4kzn.cc"
-    },
-    {
       "key": "ikanbot",
       "name": "爱看|网站",
       "type": 3,
       "api": "csp_HBIkanBotCAT"
-    },
-    {
-      "key": "xingchen",
-      "name": "星辰|网站",
-      "type": 3,
-      "api": "csp_HBXingChenCAT"
-    },
-    {
-      "key": "yingchao",
-      "name": "影巢|网站",
-      "type": 3,
-      "api": "csp_HBYingChaoCAT"
     },
     {
       "key": "kankanji",
@@ -1278,16 +1114,6 @@
       "ext": "http://hb.小虎斑.site:25252/CxsyWQQ3KhkrCwFYNA8uGQI4BEQrD14M"
     },
     {
-      "key": "xingya",
-      "name": "星芽|短剧",
-      "type": 3,
-      "api": "csp_HBmengyaCAT",
-      "style": {
-        "type": "rect",
-        "ratio": 0.75
-      }
-    },
-    {
       "key": "haokan",
       "name": "好看|短剧",
       "type": 3,
@@ -1314,16 +1140,6 @@
       }
     },
     {
-      "key": "weiguan",
-      "name": "围观|短剧",
-      "type": 3,
-      "api": "csp_HBWeiguanCAT",
-      "style": {
-        "type": "rect",
-        "ratio": 0.75
-      }
-    },
-    {
       "key": "manju",
       "name": "七猫漫|短剧",
       "type": 3,
@@ -1339,12 +1155,6 @@
         "type": "rect",
         "ratio": 0.667
       }
-    },
-    {
-      "key": "banxia",
-      "name": "半夏|短剧",
-      "type": 3,
-      "api": "csp_HBBanXiaCAT"
     },
     {
       "key": "xifanju",
